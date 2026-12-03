@@ -26,14 +26,11 @@ Route::get('/editmatch{slug}', 'MatchesController@edit');
 Route::post('/editmatch{slug}', 'MatchesController@update');
 Route::post('/deletematch{slug}', 'MatchesController@delete');
 
-//Teams
+//Teams (list / create / show only — edit/delete were never implemented)
 Route::get('/teamcreate', 'TeamsController@create');
 Route::post('/teamcreate', 'TeamsController@store');
 Route::get('/team', 'TeamsController@team');
 Route::get('/t{slug}', 'TeamsController@show');
-Route::get('/editteam{slug}', 'TeamsController@edit');
-Route::post('/editteam{slug}', 'TeamsController@update');
-Route::post('/deleteteam{slug}', 'TeamsController@delete');
 
 //Players
 Route::get('/playercreate', 'PlayersController@create');
@@ -44,12 +41,9 @@ Route::get('/editplayer{slug}', 'PlayersController@edit');
 Route::post('/editplayer{slug}', 'PlayersController@update');
 Route::post('/deleteplayer{slug}', 'PlayersController@delete');
 
-//Stadiums
+//Stadiums (list / create / show only — edit/delete were never implemented)
 Route::get('/stadiumcreate', 'StadiumsController@create');
 Route::post('/stadiumcreate', 'StadiumsController@store');
 Route::get('/stadium', 'StadiumsController@stadium');
 Route::get('/s{slug}', 'StadiumsController@show');
-Route::get('/editstadium{slug}', 'StadiumsController@edit');
-Route::post('/editstadium{slug}', 'StadiumsController@update');
-Route::post('/deletestadium{slug}', 'StadiumsController@delete');
 
