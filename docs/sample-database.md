@@ -17,8 +17,17 @@ It exists so a recruiter or classmate can import one file and browse CRUD screen
 
 ## How to import
 
+Fresh database (recommended):
+
 ```bash
 mysql -u YOUR_USER -p -e "CREATE DATABASE IF NOT EXISTS fifa2 CHARACTER SET utf8 COLLATE utf8_unicode_ci;"
+mysql -u YOUR_USER -p fifa2 < fifa2.sql
+```
+
+Re-import from scratch (drops existing data):
+
+```bash
+mysql -u YOUR_USER -p -e "DROP DATABASE IF EXISTS fifa2; CREATE DATABASE fifa2 CHARACTER SET utf8 COLLATE utf8_unicode_ci;"
 mysql -u YOUR_USER -p fifa2 < fifa2.sql
 ```
 
@@ -32,6 +41,8 @@ DB_DATABASE=fifa2
 DB_USERNAME=YOUR_USER
 DB_PASSWORD=YOUR_PASSWORD
 ```
+
+`php artisan db:seed` does **not** load this sample — `DatabaseSeeder` is empty on purpose. Always import `fifa2.sql`.
 
 ## Tables
 

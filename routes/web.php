@@ -14,7 +14,7 @@
 //Pages
 Route::get('/','PagesController@home');
 Route::get('/home','PagesController@home');
-Route::get('/a{slug}', 'PagesController@show');
+// Team detail lives at /t{slug} (TeamsController). Legacy /a{slug} alias removed.
 
 //Matches
 Route::get('/matchcreate', 'MatchesController@create');

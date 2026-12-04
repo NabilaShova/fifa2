@@ -1,9 +1,11 @@
 {
-    "name": "laravel/laravel",
+    "name": "nabilashova/fifa2",
     "description": "Laravel 5.5 sample CRUD app for a FIFA World Cup 2018 MySQL dump (portfolio / learning).",
     "keywords": [
-        "framework",
-        "laravel"
+        "laravel",
+        "fifa",
+        "sample-database",
+        "portfolio"
     ],
     "license": "MIT",
     "type": "project",

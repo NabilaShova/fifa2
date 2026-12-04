@@ -112,16 +112,7 @@ body,h2,h3 {
       <li><a href="{{ url('/team') }}">Teams</a></li>
       <li><a href="{{ url('/stadium') }}">Stadiums</a></li>
     </ul>
-    <form class="navbar-form navbar-right" action="/action_page.php">
-      <div class="input-group">
-        <input type="text" class="form-control" placeholder="Search" name="search">
-        <div class="input-group-btn">
-          <button class="btn btn-default" type="submit">
-            <i class="glyphicon glyphicon-search"></i>
-          </button>
-        </div>
-      </div>
-    </form>
+    {{-- Search UI removed: it posted to a non-existent /action_page.php --}}
   </div>
 </nav>
 

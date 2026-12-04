@@ -126,7 +126,7 @@ vendor/bin/phpunit
 
 - Sample data is a **small subset**, not a complete 2018 World Cup dataset
 - Team and stadium **edit/delete** controllers and views were never finished
-- Navbar search form posts to a non-existent `/action_page.php` (non-functional)
+- Navbar search UI was removed (it previously posted to a non-existent `/action_page.php`)
 - Auth scaffolding files exist under `app/Http/Controllers/Auth`, but auth routes are not wired in `routes/web.php`
 - Eloquent relations are basic (e.g. string team names duplicated alongside `team_id` / `stadium_id`)
 - Stack is aged (Laravel 5.5, Bootstrap 3 Sass era); no Docker / CI setup is provided here
