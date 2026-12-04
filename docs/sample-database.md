@@ -4,7 +4,7 @@
 
 `fifa2.sql` is a **phpMyAdmin SQL dump** used to recreate the MySQL/MariaDB schema and **illustrative** FIFA World Cup 2018 sample rows for this Laravel app.
 
-It exists so a recruiter or classmate can import one file and browse CRUD screens without inventing data by hand. It is **not** an official FIFA extract and is **not** a complete tournament database.
+It exists so a classmate or reviewer can import one file and browse CRUD screens without inventing data by hand. It is **not** an official FIFA extract and is **not** a complete tournament database.
 
 ## Provenance (from dump header)
 
